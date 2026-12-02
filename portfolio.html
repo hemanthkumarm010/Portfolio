@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hemanth Kumar M | Solutions Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;0,800;1,600&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+@property --gel{syntax:"<color>";inherits:true;initial-value:#ffcf70}
+:root{--velvet:#5b1424;--velvet-d:#3a0b16;--gold:#e0b25a;--chalk:#f3e9d2;--ink:#241610;--gel:#ffcf70;--x:60vw;--y:30vh;transition:--gel .9s;
+  color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#120b0a;color:var(--chalk);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;line-height:1.5}
+#spot{position:fixed;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle 340px at var(--x) var(--y),color-mix(in srgb,var(--gel) 24%,transparent),transparent)}
+.valance{position:fixed;inset:0 0 auto 0;height:2.2rem;z-index:15;background:repeating-linear-gradient(90deg,var(--velvet-d) 0 22px,var(--velvet) 22px 44px);border-bottom:3px solid var(--gold);box-shadow:0 8px 24px #000a}
+main{position:relative;z-index:2}
+section{min-height:100vh;padding:7rem 7vw 8rem;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem 4rem;align-content:center;border-bottom:1px solid #e0b25a22}
+.hd{align-self:start}
+.hd div{position:sticky;top:6rem}
+.act{font-style:italic;font-weight:700;color:var(--gold);font-size:1.3rem;margin:0}
+h2{font-family:"Bodoni Moda",serif;font-weight:800;font-size:clamp(2.2rem,5vw,4rem);line-height:1;margin:.3rem 0 1rem}
+.hd p{margin:0;max-width:24rem;color:#d9c9a8;font-style:italic}
+.body{min-width:0}
+
+/* hero */
+#top{display:block;padding-top:11rem}
+#top h1{font-family:"Bodoni Moda",serif;font-weight:800;font-size:clamp(3.4rem,13vw,10rem);line-height:.9;margin:0 0 1.5rem;letter-spacing:-.02em}
+#top p{max-width:40rem;font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 1.5rem}
+.hint{font-style:italic;color:var(--gold)}
+.facts{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.facts span{border:1px solid var(--gold);padding:.25rem .9rem;border-radius:99px;font-size:1.1rem}
+
+/* paper cards */
+.paper{background:var(--chalk);color:var(--ink);padding:1.4rem 1.6rem 1.3rem 2.4rem;border-radius:3px;box-shadow:0 18px 40px #000a;position:relative;margin-bottom:1.5rem}
+.paper::before{content:"";position:absolute;left:1.5rem;top:0;bottom:0;width:2px;background:#b4443b55}
+.paper h3{font-family:"Bodoni Moda",serif;font-size:1.5rem;margin:0}
+.paper .meta{font-style:italic;font-weight:700;color:#8a3b2c;margin:.1rem 0 .6rem}
+.paper ul{margin:0;padding-left:1.1rem}.paper li{margin-bottom:.35rem}.paper p{margin:0}
+.big{font-family:"Bodoni Moda",serif;font-weight:800;font-size:2.4rem;color:#8a3b2c;line-height:1}
+
+/* props */
+.rack{margin-bottom:1.4rem}.rack h3{font-style:italic;color:var(--gold);margin:0 0 .4rem;font-size:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips span{background:#f3e9d214;border:1px solid #f3e9d255;padding:.15rem .8rem;border-radius:4px;font-size:1.1rem;transition:background .2s,color .2s,transform .2s}
+.chips span:hover{background:var(--gel);color:var(--ink);transform:translateY(-3px) rotate(-2deg)}
+
+/* horizontal workshop */
+#work5{display:block;padding-left:0;padding-right:0}
+#work5 .hd{padding:0 7vw;margin-bottom:2rem}
+.track{display:flex;gap:1.5rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem 7vw 2rem;scrollbar-color:var(--gold) #0000}
+.track .paper{flex:0 0 min(23rem,82vw);scroll-snap-align:start;margin:0;min-height:20rem;display:flex;flex-direction:column;transform:rotate(-.6deg)}
+.track .paper:nth-child(even){transform:rotate(.7deg)}
+.track .paper p{flex:1}
+.track small{display:block;margin-top:.8rem;font-style:italic;color:#6b4a3a}
+
+.links a,.btn{display:inline-block;font:inherit;font-weight:700;font-size:1.25rem;color:var(--chalk);border:2px solid var(--gold);padding:.55rem 1.3rem;margin:.3rem .5rem .3rem 0;border-radius:2px;text-decoration:none;transition:background .2s,color .2s}
+.links a:hover{background:var(--gold);color:var(--ink)}
+#end{text-align:center;display:block;padding-top:12rem}
+#end h2{font-size:clamp(2.6rem,8vw,6rem)}
+:focus-visible{outline:3px solid #6fb1ff;outline-offset:3px}
+
+/* act nav */
+nav{position:fixed;right:1.2rem;top:50%;translate:0 -50%;z-index:12;display:grid;gap:.5rem}
+nav a{display:block;text-align:right;color:#d9c9a8;text-decoration:none;font-style:italic;font-size:1rem;opacity:.5;transition:opacity .2s,color .2s}
+nav a[aria-current=true]{opacity:1;color:var(--gold);font-weight:700}
+nav a:hover{opacity:1}
+
+/* Understudy */
+#under{position:fixed;z-index:14;right:1.2rem;bottom:0;width:clamp(86px,11vw,150px);filter:drop-shadow(0 0 20px color-mix(in srgb,var(--gel) 50%,transparent));pointer-events:none}
+#head{transform-origin:100px 150px;transition:transform .25s}
+.mouth{fill:#5a1f1a;transform-origin:center;transform-box:fill-box;transform:scaleY(.25)}
+.talk .mouth{animation:talk .22s infinite alternate}@keyframes talk{to{transform:scaleY(1.6)}}
+.bubble{position:fixed;z-index:14;right:clamp(110px,13vw,190px);bottom:1.2rem;width:min(24rem,calc(100vw - 8.5rem));background:var(--chalk);color:var(--ink);padding:.7rem 1rem .8rem;border-radius:6px 6px 0 6px;box-shadow:0 14px 34px #000c;font-size:1.1rem;line-height:1.35}
+.bubble b{display:block;font-family:"Bodoni Moda",serif;font-style:italic;font-weight:600;color:#8a3b2c;font-size:.95rem}
+.bubble::after{content:"";position:absolute;right:-9px;bottom:0;border:9px solid transparent;border-left-color:var(--chalk);border-right:0;border-bottom-color:var(--chalk)}
+
+/* curtain intro */
+.cur{position:fixed;top:0;bottom:0;width:51%;z-index:30;background:repeating-linear-gradient(90deg,var(--velvet-d) 0 26px,var(--velvet) 26px 52px,#74192e 52px 60px);transition:transform 2.4s cubic-bezier(.7,0,.2,1);pointer-events:none}
+.cur.l{left:0}.cur.r{right:0}.open .cur.l{transform:translateX(-102%)}.open .cur.r{transform:translateX(102%)}
+
+@media (max-width:860px){
+  section{grid-template-columns:minmax(0,1fr);padding:6rem 1.3rem 9rem}
+  .hd div{position:static}nav{display:none}#work5 .hd{padding:0 1.3rem}.track{padding-left:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="cur l" aria-hidden="true"></div><div class="cur r" aria-hidden="true"></div>
+<div class="valance" aria-hidden="true"></div><div id="spot" aria-hidden="true"></div>
+<nav id="nav" aria-label="Acts"></nav>
+
+<main>
+<section id="top" data-gel="#ffcf70" data-say="Good evening. I’m the Understudy. I cover for Hemanth if he can’t go on. He never misses a show, so I narrate. Scroll down, the house is yours.">
+  <p class="hint">Tonight’s performance</p>
+  <h1>Hemanth<br>Kumar M</h1>
+  <p>Solutions Engineer at Whatfix. A Computer Science engineer who builds, ships and debugs the software people actually use.</p>
+  <div class="facts"><span>Bengaluru</span><span>B.E. CSE, 9.1 CGPA</span><span>Solutions Engineer since Aug 2025</span></div>
+</section>
+
+<section id="about" data-gel="#6f9bff" data-say="Casting call. Notice the phrase “user-centric”. He means it: he debugs for the person on the other side of the screen.">
+  <div class="hd"><div><p class="act">Act I</p><h2>The Cast</h2><p>Who’s on stage.</p></div></div>
+  <div class="body"><div class="paper"><p>An innovative, solution-driven Computer Science engineer with hands-on experience in <b>full-stack development</b>, <b>SaaS integrations</b> and <b>machine learning</b>, built through academic and industry projects.</p><p style="margin-top:.8rem">He likes building scalable, user-centric applications, and works best in fast-paced, agile engineering teams.</p></div></div>
+</section>
+
+<section id="edu" data-gel="#ff9a3c" data-say="Years of rehearsal. 97.2% in Physics, Chemistry and Maths, then a 9.1 CGPA in Computer Science. The notes were taken seriously.">
+  <div class="hd"><div><p class="act">Act II</p><h2>The Rehearsals</h2><p>Education and certifications.</p></div></div>
+  <div class="body">
+    <div class="paper"><h3>Dayananda Sagar Academy of Technology and Management</h3><p class="meta">B.E. Computer Science and Engineering, Jun 2022 to 2026</p><p class="big">9.1 CGPA</p></div>
+    <div class="paper"><h3>Christ Junior College</h3><p class="meta">2nd PUC, Physics, Chemistry, Mathematics, 2020 to 2022</p><p class="big">97.2%</p></div>
+    <div class="rack"><h3>Certifications</h3><div class="chips"><span>Web Developer Bootcamp, Udemy</span><span>DSA using Java, NPTEL</span><span>Data Analysis with Python, Coursera</span><span>Databases and SQL for Data Science, Coursera</span><span>Networking Basics, Cisco</span><span>Agentblazer Innovator, Salesforce</span></div></div>
+  </div>
+</section>
+
+<section id="run" data-gel="#e2587f" data-say="The run at Whatfix. He embeds software into other people’s software, across many environments, and makes sure nothing breaks on opening night.">
+  <div class="hd"><div><p class="act">Act III</p><h2>The Run</h2><p>Work experience.</p></div></div>
+  <div class="body">
+    <div class="paper"><h3>Whatfix, Solutions Engineer</h3><p class="meta">Aug 2025 to present</p><ul>
+      <li>Customizes, integrates and deploys SaaS solutions by embedding Whatfix into enterprise applications across multiple environments.</li>
+      <li>Owns end-to-end deployment: smooth releases and post-deployment validation.</li>
+      <li>Writes Advanced Customization (AC) code in JavaScript, following engineering best practices for scalable, maintainable solutions.</li>
+      <li>Debugs UI, integration, performance and responsive-design issues so production stays stable across devices.</li>
+      <li>Works with engineering, QA, product and customer teams in an agile model, including AI agents and AI-based products.</li></ul></div>
+    <div class="paper"><h3>Varcons Technologies, Full-Stack Web Development Intern</h3><p class="meta">May 2024</p><ul>
+      <li>Built and deployed a responsive web template for Azayd IT Consulting Services.</li>
+      <li>Designed and integrated a MySQL database for real-time storage and retrieval of dynamic content.</li>
+      <li>Built front-end and back-end features, delivering a fully client-ready product.</li></ul></div>
+  </div>
+</section>
+
+<section id="props" data-gel="#3de0b0" data-say="The prop room. Hover over anything. Everything in here has been picked up and used.">
+  <div class="hd"><div><p class="act">Act IV</p><h2>The Prop Room</h2><p>Technical skills.</p></div></div>
+  <div class="body">
+    <div class="rack"><h3>Languages and core</h3><div class="chips"><span>JavaScript</span><span>Java</span><span>Python</span><span>C</span><span>SQL</span><span>Data Structures</span><span>Algorithms</span><span>OOPS</span></div></div>
+    <div class="rack"><h3>Web</h3><div class="chips"><span>HTML</span><span>CSS</span><span>DOM manipulation</span><span>JS object model</span><span>Node.js</span><span>React.js</span><span>RESTful APIs</span><span>JSON</span></div></div>
+    <div class="rack"><h3>AI and machine learning</h3><div class="chips"><span>ML fundamentals</span><span>Model training and evaluation</span><span>AI-assisted development</span><span>API-based ML integration</span></div></div>
+    <div class="rack"><h3>Developer tools</h3><div class="chips"><span>GitHub</span><span>Postman</span><span>VS Code</span><span>Eclipse</span><span>Jupyter Notebook</span><span>CI/CD</span><span>Power BI</span></div></div>
+  </div>
+</section>
+
+<section id="work5" data-gel="#ffb36b" data-say="The workshop. Four builds, from a steganography tool to a roommate matcher. Scroll sideways to see them all.">
+  <div class="hd"><div><p class="act">Act V</p><h2>The Workshop</h2><p>Projects. Scroll sideways.</p></div></div>
+  <div class="track" tabindex="0" aria-label="Projects, scroll sideways">
+    <div class="paper"><h3>Steganography Tool</h3><p class="meta">Java, May 2025</p><p>A Java tool with a GUI that hides and extracts text messages and files inside images using LSB encoding, with file handling and visual feedback in a custom Swing interface.</p></div>
+    <div class="paper"><h3>EcoScore</h3><p class="meta">Python, Flask, ML, Dec 2024</p><p>A platform that predicts a sustainable-lifestyle rating with a Random Forest model, plus a carbon footprint calculator, gamified challenges and rewards. Includes data cleaning, one-hot encoding and normalization.</p></div>
+    <div class="paper"><h3>MateUp</h3><p class="meta">Node.js, Express, MySQL, Jun 2024</p><p>A web platform that helps students find compatible roommates through matching algorithms, with secure backend APIs for profiles and match history.</p></div>
+    <div class="paper"><h3>Virtual Assistant</h3><p class="meta">Python, Jan 2024</p><p>A voice-controlled assistant that plays music, fetches news, defines words and answers from Wikipedia, using Google Speech, pyttsx3, NewsAPI and Merriam-Webster APIs.</p></div>
+  </div>
+</section>
+
+<section id="off" data-gel="#c58bff" data-say="Off-stage. He’s also an actual stage artist, which is why his explanations have good timing.">
+  <div class="hd"><div><p class="act">Act VI</p><h2>Off-Stage</h2><p>Beyond the code.</p></div></div>
+  <div class="body"><div class="paper"><ul>
+    <li>Artist on the college Drama Team and 3 Wall Crew, with several prizes for monologues, skits, mime and street plays.</li>
+    <li>Volunteer at the Algosphere tech club; took part in its Tic-Tac-Code competition.</li>
+    <li>Active in the CJC Model United Nations Society; School Captain at RMS International School.</li></ul></div></div>
+</section>
+
+<section id="end" data-gel="#ffcf70" data-say="Curtain call. If you’re hiring, collaborating or just curious, the stage door is open.">
+  <h2>Curtain call</h2>
+  <p>Let’s build something worth applauding.</p>
+  <div class="links"><a href="mailto:hemanth010kumarm@gmail.com">Email</a><a href="https://www.linkedin.com/in/hemanth-kumar-m-b32714259/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/hemanthkumarm010" target="_blank" rel="noopener">GitHub</a></div>
+</section>
+</main>
+
+<div class="bubble" aria-live="polite"><b>The Understudy</b><span id="line"></span></div>
+<svg id="under" viewBox="0 0 200 320" role="img" aria-label="The Understudy, a character in black with a red bow tie">
+  <path d="M30 320 q4-130 70-140 q66 10 70 140z" fill="#17110f"/>
+  <path d="M78 178 l22 30 l22-30 q-22-12-44 0z" fill="#efe4cf"/>
+  <path d="M88 192 l12 8 l12-8 l0 14 l-12-6 l-12 6z" fill="#b31f2f"/>
+  <g id="head"><rect x="86" y="140" width="28" height="30" fill="#c58d68"/>
+    <ellipse cx="100" cy="96" rx="46" ry="52" fill="#d9a07a"/>
+    <path d="M52 92 q-6-52 48-52 q54 0 48 52 q-10-30-48-30 q-38 0-48 30z" fill="#1d130f"/>
+    <path d="M72 78 q10-8 20-2M108 76 q10-6 20 2" stroke="#1d130f" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="80" cy="92" rx="10" ry="9" fill="#fff"/><ellipse cx="120" cy="92" rx="10" ry="9" fill="#fff"/>
+    <circle id="pl" cx="80" cy="92" r="4.5" fill="#1d130f"/><circle id="pr" cx="120" cy="92" r="4.5" fill="#1d130f"/>
+    <path d="M100 98 q-6 14 2 16" stroke="#a8704f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path class="mouth" d="M84 124 q16 14 32 0 q-16 -4 -32 0z"/></g>
+</svg>
+
+<script>
+var $=function(i){return document.getElementById(i)},root=document.documentElement;
+var line=$("line"),under=$("under"),timer,cur="",reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var secs=[].slice.call(document.querySelectorAll("section")),nav=$("nav");
+var names=["Overture","The Cast","The Rehearsals","The Run","The Prop Room","The Workshop","Off-Stage","Curtain call"];
+secs.forEach(function(s,k){var a=document.createElement("a");a.href="#"+s.id;a.textContent=names[k];nav.appendChild(a)});
+
+function say(t){
+  clearInterval(timer);under.classList.add("talk");
+  if(reduce){line.textContent=t;under.classList.remove("talk");return}
+  var n=0;timer=setInterval(function(){n++;line.textContent=t.slice(0,n);if(n>=t.length){clearInterval(timer);under.classList.remove("talk")}},20);
+}
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(!e.isIntersecting||cur===e.target.id)return;cur=e.target.id;
+    root.style.setProperty("--gel",e.target.dataset.gel);say(e.target.dataset.say);
+    [].forEach.call(nav.children,function(a){a.setAttribute("aria-current",a.getAttribute("href")==="#"+cur)});
+  });
+},{rootMargin:"-45% 0px -45% 0px"});
+secs.forEach(function(s){io.observe(s)});
+
+addEventListener("pointermove",function(e){
+  root.style.setProperty("--x",e.clientX+"px");root.style.setProperty("--y",e.clientY+"px");
+  var r=under.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.3),m=Math.hypot(dx,dy)||1,k=Math.min(5,m/40);
+  ["pl","pr"].forEach(function(i){$(i).style.transform="translate("+(dx/m*k)+"px,"+(dy/m*k)+"px)"});
+  $("head").style.transform="rotate("+Math.max(-6,Math.min(6,dx/-120))+"deg)";
+});
+setTimeout(function(){document.body.classList.add("open")},reduce?0:500);
+</script>
+</body>
+</html>
